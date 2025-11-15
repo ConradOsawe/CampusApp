@@ -1,0 +1,111 @@
+
+import type { ListingItem, Category } from './types';
+import { Condition } from './types';
+
+export const CATEGORIES: Category[] = [
+  "Textbooks",
+  "Electronics",
+  "Hostel Items",
+  "Clothing",
+  "Stationery",
+  "Bicycles",
+  "Others"
+];
+
+export const CONDITIONS: Condition[] = [
+  Condition.NEW,
+  Condition.LIKE_NEW,
+  Condition.GOOD,
+  Condition.USED,
+];
+
+export const MOCK_LISTINGS: ListingItem[] = [
+  {
+    id: 1,
+    title: "Barely Used Engineering Textbook",
+    description: "Fundamentals of Thermodynamics, 8th Edition. No highlighting, perfect condition. Essential for ME-201.",
+    price: 4500,
+    category: "Textbooks",
+    condition: Condition.LIKE_NEW,
+    imageUrl: "https://picsum.photos/seed/book/500/500",
+    seller: { name: "Rohan Sharma", avatarUrl: "https://picsum.photos/seed/rohan/100/100" },
+    postedDate: "2024-07-20T10:00:00Z",
+  },
+  {
+    id: 2,
+    title: "HP Pavilion Gaming Laptop",
+    description: "GTX 1650, 8GB RAM, 512GB SSD. Great for coding and light gaming. Selling because I upgraded.",
+    price: 40000,
+    category: "Electronics",
+    condition: Condition.GOOD,
+    imageUrl: "https://picsum.photos/seed/laptop/500/500",
+    seller: { name: "Priya Singh", avatarUrl: "https://picsum.photos/seed/priya/100/100" },
+    postedDate: "2024-07-21T12:30:00Z",
+  },
+  {
+    id: 3,
+    title: "Sturdy Study Desk",
+    description: "Wooden study desk with two drawers. Minor scratches but very stable. Perfect for hostel rooms.",
+    price: 1500,
+    category: "Hostel Items",
+    condition: Condition.USED,
+    imageUrl: "https://picsum.photos/seed/desk/500/500",
+    seller: { name: "Amit Kumar", avatarUrl: "https://picsum.photos/seed/amit/100/100" },
+    postedDate: "2024-07-19T15:00:00Z",
+  },
+  {
+    id: 4,
+    title: "Hero Sprint Bicycle",
+    description: "21-gear mountain bike. Good for campus commute. Serviced recently. Helmet included.",
+    price: 6000,
+    category: "Bicycles",
+    condition: Condition.GOOD,
+    imageUrl: "https://picsum.photos/seed/bicycle/500/500",
+    seller: { name: "Sneha Patel", avatarUrl: "https://picsum.photos/seed/sneha/100/100" },
+    postedDate: "2024-07-22T08:00:00Z",
+  },
+  {
+    id: 5,
+    title: "Set of Unused Notebooks",
+    description: "Pack of 5 Classmate notebooks. Bought extra, never used. Single line, 200 pages each.",
+    price: 250,
+    category: "Stationery",
+    condition: Condition.NEW,
+    imageUrl: "https://picsum.photos/seed/notebooks/500/500",
+    seller: { name: "Rohan Sharma", avatarUrl: "https://picsum.photos/seed/rohan/100/100" },
+    postedDate: "2024-07-21T18:45:00Z",
+  },
+  {
+    id: 6,
+    title: "Denim Jacket",
+    description: "Branded denim jacket, medium size. Worn only a few times. Stylish and comfortable.",
+    price: 800,
+    category: "Clothing",
+    condition: Condition.LIKE_NEW,
+    imageUrl: "https://picsum.photos/seed/jacket/500/500",
+    seller: { name: "Priya Singh", avatarUrl: "https://picsum.photos/seed/priya/100/100" },
+    postedDate: "2024-07-18T20:00:00Z",
+  },
+   {
+    id: 7,
+    title: "Mini Fridge for Hostel",
+    description: "90L mini fridge, perfect for a small room. Keeps drinks and snacks cool. In perfect working condition.",
+    price: 5000,
+    category: "Hostel Items",
+    condition: Condition.GOOD,
+    imageUrl: "https://picsum.photos/seed/fridge/500/500",
+    seller: { name: "Vikram Reddy", avatarUrl: "https://picsum.photos/seed/vikram/100/100" },
+    postedDate: "2024-07-22T11:00:00Z",
+  },
+  {
+    id: 8,
+    title: "Boat Rockerz 450 Headphones",
+    description: "Wireless Bluetooth headphones with great bass. Up to 15 hours battery. Includes charging cable.",
+    price: 1200,
+    category: "Electronics",
+    condition: Condition.LIKE_NEW,
+    imageUrl: "https://picsum.photos/seed/headphones/500/500",
+    seller: { name: "Anjali Mehta", avatarUrl: "https://picsum.photos/seed/anjali/100/100" },
+    postedDate: "2024-07-20T14:20:00Z",
+  },
+];
